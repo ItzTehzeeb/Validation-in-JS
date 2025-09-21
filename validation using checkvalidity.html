@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>...</title>
+</head>
+
+<body>
+    <p>Enter your age to continue.</p>
+    <input type="number" id="age" min="13" max="99" required>
+    <button onclick="validateIt()">OK</button>
+    <p id="result"></p>
+</body>
+<script>
+    function validateIt() {
+        var userAge = document.getElementById("age");
+        if (!userAge.checkValidity()) {
+            document.getElementById("result").innerHTML = "You must be between 13 and 99 to continue.";
+        }
+        else {
+            document.getElementById("result").innerHTML = "Welcome user!"
+        }
+    }
+</script>
+
+</html>
